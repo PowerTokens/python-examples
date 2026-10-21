@@ -11,6 +11,7 @@ Python examples for building AI applications with the **PowerTokens unified AI A
 | Example | Model | Path |
 |---------|-------|------|
 | MiniMax chat | `MiniMax-M3` | [`chat/minimax_m3.py`](chat/minimax_m3.py) |
+| MiniMax M3.1 Flash chat | `MiniMax-M3.1-Flash` | [`chat/minimax_m3_1_flash.py`](chat/minimax_m3_1_flash.py) |
 | Qwen chat | `qwen3-max` | [`chat/qwen3_max.py`](chat/qwen3_max.py) |
 | GLM chat | `glm-5.2` | [`chat/glm_5_2.py`](chat/glm_5_2.py) |
 | Vidu Q4 preview image-to-video | `viduq4-preview` | [`video/viduq4_preview_image_to_video.py`](video/viduq4_preview_image_to_video.py) |
@@ -35,6 +36,7 @@ Base URL for OpenAI-compatible SDKs: `https://api.powertokens.ai/v1`
 ```bash
 export POWERTOKENS_API_KEY=your_key
 python chat/minimax_m3.py
+# or: python chat/minimax_m3_1_flash.py
 # or: python chat/qwen3_max.py
 # or: python chat/glm_5_2.py
 # video (Vidu native endpoints; submits a task and polls):
@@ -83,7 +85,7 @@ https://api.powertokens.ai/v1
 Example model ids (always confirm in the live catalog):
 
 - GLM: `glm-5.2`
-- MiniMax: `MiniMax-M3`
+- MiniMax: `MiniMax-M3`, `MiniMax-M3.1-Flash` (docs; 1M context)
 - DeepSeek: `deepseek-v3-2-251201`
 
 ```python
