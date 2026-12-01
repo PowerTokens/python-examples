@@ -66,6 +66,8 @@ print(resp.choices[0].message.content)
 
 Create an API key in the [dashboard](https://www.powertokens.ai/en/api-keys?utm_source=github&utm_medium=readme&utm_campaign=sdk-python).
 
+Need a key? [Create one](https://www.powertokens.ai/api-keys?utm_source=github&utm_medium=readme&utm_campaign=python-examples) · [Top up](https://www.powertokens.ai/billing?utm_source=github&utm_medium=readme&utm_campaign=python-examples). International cards and PayPal are supported; no Chinese phone number is required, and one key works across all models.
+
 ## FAQ (common search questions)
 
 ### How do I call Qwen API without a Chinese account?
